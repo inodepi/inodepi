@@ -11,7 +11,7 @@ Nine years in high-volume BPO operations taught me where manual work hides.
 If it's repetitive, I'll automate it.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/6_automations-running_in_production-f5a623?style=for-the-badge" alt="6 automations running in production" />
+  <img src="https://img.shields.io/badge/4_automations-running_in_production-f5a623?style=for-the-badge" alt="4 automations running in production" />
   <img src="https://img.shields.io/badge/default_stack-n8n-f5a623?style=for-the-badge&logo=n8n&logoColor=white" alt="Default stack: n8n" />
   <img src="https://img.shields.io/badge/experience-9_yrs_high--volume_ops-1b3a5c?style=for-the-badge" alt="9 years in high-volume operations" />
 </p>
@@ -26,8 +26,6 @@ If it's repetitive, I'll automate it.
 | **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 15 researched emails a day at 09:30 in the prospect's timezone, and follow up three times until someone replies. | [build page](https://inodepi.github.io/lead-enrichment/) |
 | **AR Invoice Reminder** | Reads a client and invoice tracker, computes days past due, sends a tone-matched reminder (friendly / firm / urgent) signed from your inbox, logs the follow-up and pings `#invoices`. A reply claiming payment stops the sequence. | [build page](https://inodepi.github.io/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
 | **Dead Lead Retrieval** | Reopens dormant leads with context-aware check-ins it sends itself, flips the row to `Sent`, pings Discord (`#dead-leads`), and marks `Replied` when they answer. | [build page](https://inodepi.github.io/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
-| **AI Voice Receptionist** | Answers missed and after-hours calls for appointment-based businesses — captures intake, books appointments and logs every call. **HIPAA-compliant build available.** | [build page](https://inodepi.github.io/voice-receptionist/) · [repo](https://github.com/inodepi/voice-receptionist) |
-| **Sales Call QA & Coaching** | Scores every sales call with Gemini, verifies quotes against the transcript and files a weekly coaching digest. | [build page](https://inodepi.github.io/sales-call-qa/) · [demo](https://inodepi.github.io/sales-call-qa/demo/) |
 
 ## 🧩 Side projects
 
