@@ -49,6 +49,7 @@ Typical stack: `n8n` · `REST & GraphQL` · `Webhooks` · `AI models` · `Postgr
 
 | Project | What it is | Open |
 |---|---|---|
+| **Websites** | Websites that catch the lead — four demo builds (heating, towing, cabin rental, dental), each with a labelled systems layer showing the booking, intake and follow-up behind it. Site and workflow, one handover. | [build page](https://inodepi.github.io/websites/) |
 | **HappyFone WebUI** | A production, dependency-free agent console for Telnyx WebRTC outbound calling — sign in, place real calls and manage the full call lifecycle from the browser. | [build page](https://inodepi.github.io/happyfone-webui/) · [live app](https://inodepi.github.io/happyfone-webui/app/) · [repo](https://github.com/inodepi/happyfone-webui) |
 | **AdBlock Island** | Pick one of nine classes, sweep the static and survive the Algorithm — room-code co-op on a token-guarded Vercel room desk. | [build page](https://inodepi.github.io/adblock-island/) · [play](https://inodepi.github.io/adblock-island/game/) · [repo](https://github.com/inodepi/adblock-island) |
 | **Tippy Card Monte** | Follow the shuffle. Six modes, 15 medals and one very smug coin — a pixel-art card monte in a single page, no build and no backend. | [build page](https://inodepi.github.io/tippy-card-monte/) · [play](https://inodepi.github.io/tippy-card-monte/game/) |
