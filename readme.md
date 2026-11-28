@@ -65,7 +65,7 @@ Scope and price are agreed before the build starts. If n8n is not the right fit 
 
 * **📅 Discovery call:** [Book a 15-minute call](https://cal.com/christian-john-vallejos-adws8d/discovery)
 * **📧 Email:** [kristiandyanbusiness@gmail.com](mailto:kristiandyanbusiness@gmail.com)
-* **💬 WhatsApp:** [+63 938 604 2425](https://wa.me/639386042425)
+* **💬 WhatsApp:** [Send me a DM](https://wa.me/639386042425)
 * **⏱ Response:** Replies within one business day
 
 No pitch deck. Bring the process that hurts and the tools it touches.
@@ -78,7 +78,7 @@ No pitch deck. Bring the process that hurts and the tools it touches.
     <img src="https://img.shields.io/badge/Email-Say_Hi-eaf0f8?style=for-the-badge" alt="Email" />
   </a>
   <a href="https://wa.me/639386042425">
-    <img src="https://img.shields.io/badge/WhatsApp-+63_938_604_2425-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-Send_me_a_DM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: send me a DM" />
   </a>
 </p>
 
