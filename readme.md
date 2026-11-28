@@ -5,13 +5,13 @@
 **n8n automation architect.** I build multi-workflow systems that connect APIs,
 webhooks, AI pipelines and CRM operations into one dependable pipeline. AI voice
 receptionists for appointment-based businesses, invoice agents, lead revival and
-sales-call QA — human-in-the-loop by design.
+sales-call QA — auto-send where it makes sense, human approval where it matters.
 
 Nine years in high-volume BPO operations taught me where manual work hides.
 If it's repetitive, I'll automate it.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/4_automations-running_in_production-f5a623?style=for-the-badge" alt="4 automations running in production" />
+  <img src="https://img.shields.io/badge/6_automations-running_in_production-f5a623?style=for-the-badge" alt="6 automations running in production" />
   <img src="https://img.shields.io/badge/default_stack-n8n-f5a623?style=for-the-badge&logo=n8n&logoColor=white" alt="Default stack: n8n" />
   <img src="https://img.shields.io/badge/experience-9_yrs_high--volume_ops-1b3a5c?style=for-the-badge" alt="9 years in high-volume operations" />
 </p>
@@ -22,9 +22,11 @@ If it's repetitive, I'll automate it.
 
 | Build | What it does | Open |
 |---|---|---|
+| **Lead Intake** | A five-field intake form that turns one submit into a spreadsheet row, a Discord alert and a confirmation email to the lead — with contact windows in the visitor's timezone. **Live on this site.** | [build page](https://inodepi.github.io/lead-intake/) · [repo](https://github.com/inodepi/lead-intake) |
+| **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 15 researched emails a day at 09:30 in the prospect's timezone, and follow up three times until someone replies. | [build page](https://inodepi.github.io/lead-enrichment/) |
+| **AR Invoice Reminder** | Reads a client and invoice tracker, computes days past due, sends a tone-matched reminder (friendly / firm / urgent) signed from your inbox, logs the follow-up and pings `#invoices`. A reply claiming payment stops the sequence. | [build page](https://inodepi.github.io/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
+| **Dead Lead Retrieval** | Reopens dormant leads with context-aware check-ins it sends itself, flips the row to `Sent`, pings Discord (`#dead-leads`), and marks `Replied` when they answer. | [build page](https://inodepi.github.io/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
 | **AI Voice Receptionist** | Answers missed and after-hours calls for appointment-based businesses — captures intake, books appointments and logs every call. **HIPAA-compliant build available.** | [build page](https://inodepi.github.io/voice-receptionist/) · [repo](https://github.com/inodepi/voice-receptionist) |
-| **AR Invoice Reminder** | Reads the invoice tracker, computes days past due and files a tone-matched reminder as a **Gmail draft** — a human still presses send. | [build page](https://inodepi.github.io/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
-| **Dead Lead Retrieval** | Drafts personalized check-ins for dormant leads, files them as Gmail drafts and tracks every lead in the CRM — human-in-the-loop. | [build page](https://inodepi.github.io/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
 | **Sales Call QA & Coaching** | Scores every sales call with Gemini, verifies quotes against the transcript and files a weekly coaching digest. | [build page](https://inodepi.github.io/sales-call-qa/) · [demo](https://inodepi.github.io/sales-call-qa/demo/) |
 
 ## 🧩 Side projects
