@@ -13,7 +13,7 @@ Nine years in high-volume BPO operations taught me where manual work hides. If i
   <img src="https://img.shields.io/badge/status-available_for_build_work-2ea44f?style=for-the-badge" alt="Available for new build work" />
 </p>
 
-🌐 Films, build pages and the full blueprint: **[inodepi.github.io](https://inodepi.github.io)**
+🌐 Portfolio, case studies and live demos: **[inodepi.dev](https://inodepi.dev)**
 
 ## 🎯 The four leaks I fix
 
@@ -21,10 +21,10 @@ The call nobody answered, the lead nobody researched, the lead that went quiet, 
 
 | Leak | Build |
 |---|---|
-| ☎️ The call nobody answered | [Catch](https://inodepi.github.io/omnichannel-receptionist/) |
-| 🔎 The lead nobody researched | [Enrich](https://inodepi.github.io/lead-enrichment/) |
-| 💤 The lead that went quiet | [Revive](https://inodepi.github.io/dead-lead-retrieval/) |
-| 🧾 The invoice nobody chased | [Remind](https://inodepi.github.io/ar-invoice-reminder/) |
+| ☎️ The call nobody answered | [Catch](https://inodepi.dev/voice-receptionist/) |
+| 🔎 The lead nobody researched | [Enrich](https://inodepi.dev/lead-enrichment/) |
+| 💤 The lead that went quiet | [Revive](https://inodepi.dev/dead-lead-retrieval/) |
+| 🧾 The invoice nobody chased | [Remind](https://inodepi.dev/ar-invoice-reminder/) |
 
 ## 🛠 What I build
 
@@ -40,19 +40,11 @@ Typical stack: `n8n` · `REST & GraphQL` · `Webhooks` · `AI models` · `Postgr
 
 | Build | What it does | Open |
 |---|---|---|
-| **Lead Intake** | One submit writes the row, posts a team alert and emails the lead a confirmation, with contact windows in their own timezone. **Live on this site.** Single-channel and omnichannel (voice + SMS + chat) are priced separately. | [build page](https://inodepi.github.io/lead-intake/) · [repo](https://github.com/inodepi/lead-intake) |
-| **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 15 researched emails a day at 09:30 local, and follow up three times until someone replies. Your accounts, flat setup fee. | [build page](https://inodepi.github.io/lead-enrichment/) · [repo](https://github.com/inodepi/lead-enrichment) |
-| **Dead Lead Retrieval** | A daily n8n run sends context-aware check-ins to dormant leads, flips the row to `Sent` and pings the team channel with “{name} is haunting you”. A reply marks the row `Replied`. Your accounts, flat setup fee. | [build page](https://inodepi.github.io/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
-| **AR Invoice Reminder** | A daily n8n run computes days overdue, sends a tone-matched reminder signed from your inbox, writes the follow-up back to the row and pings the team channel with the client, invoice and amount. Your accounts, flat setup fee. | [build page](https://inodepi.github.io/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
-
-## 🧩 Side projects
-
-| Project | What it is | Open |
-|---|---|---|
-| **Websites** | Websites that catch the lead — four demo builds (heating, towing, cabin rental, dental), each with a labelled systems layer showing the booking, intake and follow-up behind it. Site and workflow, one handover. | [build page](https://inodepi.github.io/websites/) |
-| **HappyFone WebUI** | A production, dependency-free agent console for Telnyx WebRTC outbound calling — sign in, place real calls and manage the full call lifecycle from the browser. | [build page](https://inodepi.github.io/happyfone-webui/) · [live app](https://inodepi.github.io/happyfone-webui/app/) · [repo](https://github.com/inodepi/happyfone-webui) |
-| **AdBlock Island** | Pick one of nine classes, sweep the static and survive the Algorithm — room-code co-op on a token-guarded Vercel room desk. | [build page](https://inodepi.github.io/adblock-island/) · [play](https://inodepi.github.io/adblock-island/game/) · [repo](https://github.com/inodepi/adblock-island) |
-| **Tippy Card Monte** | Follow the shuffle. Six modes, 15 medals and one very smug coin — a pixel-art card monte in a single page, no build and no backend. | [build page](https://inodepi.github.io/tippy-card-monte/) · [play](https://inodepi.github.io/tippy-card-monte/game/) |
+| **Lead Intake** | One submit writes the row, posts a team alert and emails the lead a confirmation, with contact windows in their own timezone. | [case study](https://inodepi.dev/lead-intake/) · [repo](https://github.com/inodepi/lead-intake) |
+| **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 25 researched emails a day at 09:30 local, and follow up four times until someone replies. | [case study](https://inodepi.dev/lead-enrichment/) · [repo](https://github.com/inodepi/lead-enrichment) |
+| **Dead Lead Retrieval** | A daily n8n run sends context-aware check-ins to dormant leads, flips the row to `Sent` and pings Discord with “{name} is haunting you”. A reply marks the row `Replied`. | [case study](https://inodepi.dev/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
+| **AR Invoice Reminder** | A daily n8n run computes days overdue, sends a tone-matched reminder signed from your inbox, writes the follow-up back to the row and pings Discord with the client, invoice and amount. | [case study](https://inodepi.dev/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
+| **Websites** | Five concept builds for local service businesses — roofing, heating and cooling, towing, cabin rental and dental — with the intake, booking or follow-up wired behind each. | [websites](https://inodepi.dev/websites/) |
 
 ## 🚀 How it works
 
@@ -60,28 +52,24 @@ Typical stack: `n8n` · `REST & GraphQL` · `Webhooks` · `AI models` · `Postgr
 2. **Design the graph** — triggers, data contracts, sub-workflows, fallbacks, and the order things fail in. Nothing is built until the plan is approved.
 3. **Build & hand over** — built and tested against real payloads, documented, and deployed with monitoring. You keep ownership of every account and credential.
 
-Scope and price are agreed before the build starts. If n8n is not the right fit for your stack, or automation is not worth it, the audit will say so.
+Scope and timeline are agreed before the build starts. If n8n is not the right fit for your stack, or automation is not worth it, the audit will say so.
 
 ## 📬 Contact
 
-* **📅 Discovery call:** [Book a 15-minute call](https://cal.com/christian-john-vallejos-adws8d/discovery)
-* **📧 Email:** [kristiandyanbusiness@gmail.com](mailto:kristiandyanbusiness@gmail.com)
-* **💬 WhatsApp:** [Send me a DM](https://wa.me/639386042425)
+* **📅 Discovery call:** [Book a 15-minute call](https://zcal.info/ApicTNfU3q7JZiNPLAa8)
+* **📧 Email:** [christian@inodepi.dev](mailto:christian@inodepi.dev)
 * **⏱ Response:** Replies within one business day
 
 No pitch deck. Bring the process that hurts and the tools it touches.
 
 <p align="left">
-  <a href="https://cal.com/christian-john-vallejos-adws8d/discovery">
-    <img src="https://img.shields.io/badge/Book_a_discovery_call-15_min-f5a623?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a discovery call" />
+  <a href="https://zcal.info/ApicTNfU3q7JZiNPLAa8">
+    <img src="https://img.shields.io/badge/Book_a_call-15_min-f5a623?style=for-the-badge&logo=zoho&logoColor=white" alt="Book a 15-minute call" />
   </a>
-  <a href="mailto:kristiandyanbusiness@gmail.com">
+  <a href="mailto:christian@inodepi.dev">
     <img src="https://img.shields.io/badge/Email-Say_Hi-eaf0f8?style=for-the-badge" alt="Email" />
-  </a>
-  <a href="https://wa.me/639386042425">
-    <img src="https://img.shields.io/badge/WhatsApp-Send_me_a_DM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: send me a DM" />
   </a>
 </p>
 
 > **Irrational. Just like π.**
-> Films, build pages and the full blueprint: [inodepi.github.io](https://inodepi.github.io)
+> Portfolio, case studies and live demos: [inodepi.dev](https://inodepi.dev)
