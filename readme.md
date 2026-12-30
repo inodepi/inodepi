@@ -2,7 +2,7 @@
   <img src="assets/readme-banner.png" alt="inodepi — n8n automation architect. Your operations, wired end to end." width="100%" />
 </p>
 
-**AI receptionist + follow-up systems for home-service businesses.** I build the website, the AI receptionist and the n8n workflows behind it — booking, follow-ups, invoicing — so revenue stops leaking. One build, one handover. You own everything.
+**AI receptionist + follow-up systems for local service businesses.** I build the AI receptionist and the n8n workflows behind it — answering missed calls, chasing quotes, booking appointments, invoicing — so revenue stops leaking. One build, one handover. You own everything.
 
 Nine years in high-volume BPO operations taught me where manual work hides. If it's repetitive, I'll automate it.
 
