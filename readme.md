@@ -49,16 +49,6 @@ The call nobody answered, the lead nobody researched, the lead that went quiet, 
 
 Typical stack: `n8n` · `REST & GraphQL` · `Webhooks` · `AI models` · `Postgres`
 
-## 🤖 Featured builds
-
-| Build | What it does | Open |
-|---|---|---|
-| **Lead Intake** | One submit writes the row, posts a team alert and emails the lead a confirmation, with contact windows in their own timezone. | [case study](https://inodepi.dev/lead-intake/) · [repo](https://github.com/inodepi/lead-intake) |
-| **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 25 researched emails a day at 09:30 local, and follow up four times until someone replies. | [case study](https://inodepi.dev/lead-enrichment/) · [repo](https://github.com/inodepi/lead-enrichment) |
-| **Dead Lead Retrieval** | A daily n8n run sends context-aware check-ins to dormant leads, flips the row to `Sent` and pings Discord with “{name} is haunting you”. A reply marks the row `Replied`. | [case study](https://inodepi.dev/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
-| **AR Invoice Reminder** | A daily n8n run computes days overdue, sends a tone-matched reminder signed from your inbox, writes the follow-up back to the row and pings Discord with the client, invoice and amount. | [case study](https://inodepi.dev/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
-| **Websites** | Five concept builds for local service businesses — roofing, heating and cooling, towing, cabin rental and dental — with the intake, booking or follow-up wired behind each. | [websites](https://inodepi.dev/websites/) |
-
 ## 🚀 How it works
 
 1. **Systems audit** — we map where work enters, where it stalls, and which tool owns the truth. You leave with a written system diagram and a scoped build plan, whether or not we build together.
