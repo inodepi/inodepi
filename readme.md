@@ -15,16 +15,29 @@ Nine years in high-volume BPO operations taught me where manual work hides. If i
 
 🌐 Portfolio, case studies and live demos: **[inodepi.dev](https://inodepi.dev)**
 
-## 🎯 The four leaks I fix
+## 🎙 AI receptionist
 
-The call nobody answered, the lead nobody researched, the lead that went quiet, and the invoice nobody chased.
+| Build | What it does | Open |
+|---|---|---|
+| **Ridgeworks AI Receptionist** | Live browser demo: Retell answers as a fictional roofing company's receptionist, qualifies the caller and emails a summary + ballpark quote seconds after hangup. | [talk to it](https://inodepi.dev/demo/ridgeworks/#call) · [how it works](https://inodepi.dev/voice-receptionist/) · [repo](https://github.com/inodepi/ridgeworks-ai-receptionist) |
+| **Voice Receptionist** | The Retell + n8n build behind the demo: one question per turn, letter-by-letter email readback, summary and quote on `call_analyzed`. | [case study](https://inodepi.dev/voice-receptionist/) · [repo](https://github.com/inodepi/voice-receptionist) |
 
-| Leak | Build |
-|---|---|
-| ☎️ The call nobody answered | [Catch](https://inodepi.dev/voice-receptionist/) |
-| 🔎 The lead nobody researched | [Enrich](https://inodepi.dev/lead-enrichment/) |
-| 💤 The lead that went quiet | [Revive](https://inodepi.dev/dead-lead-retrieval/) |
-| 🧾 The invoice nobody chased | [Remind](https://inodepi.dev/ar-invoice-reminder/) |
+## 🔁 Lead follow-up & ops
+
+The call nobody answered, the lead nobody researched, the lead that went quiet, the invoice nobody chased.
+
+| Build | What it does | Open |
+|---|---|---|
+| **Lead Intake** | One submit writes the row, posts a team alert and emails the lead a confirmation, with contact windows in their own timezone. | [case study](https://inodepi.dev/lead-intake/) · [repo](https://github.com/inodepi/lead-intake) |
+| **AI Lead Enrichment** | Three n8n workflows enrich each lead from its own site, send 25 researched emails a day at 09:30 local, and follow up four times until someone replies. | [case study](https://inodepi.dev/lead-enrichment/) · [repo](https://github.com/inodepi/lead-enrichment) |
+| **Dead Lead Retrieval** | A daily n8n run sends context-aware check-ins to dormant leads, flips the row to `Sent` and pings Discord with “{name} is haunting you”. A reply marks the row `Replied`. | [case study](https://inodepi.dev/dead-lead-retrieval/) · [repo](https://github.com/inodepi/dead-lead-retrieval) |
+| **AR Invoice Reminder** | A daily n8n run computes days overdue, sends a tone-matched reminder signed from your inbox, writes the follow-up back to the row and pings Discord with the client, invoice and amount. | [case study](https://inodepi.dev/ar-invoice-reminder/) · [repo](https://github.com/inodepi/ar-invoice-reminder-agent) |
+
+## 🌐 Websites
+
+| Build | What it does | Open |
+|---|---|---|
+| **Websites that catch the lead** | Five concept builds for local service businesses — roofing, heating and cooling, towing, cabin rental and dental — each with the intake, booking or follow-up wired behind it. | [websites](https://inodepi.dev/websites/) · [repo](https://github.com/inodepi/inodepi.github.io) |
 
 ## 🛠 What I build
 
